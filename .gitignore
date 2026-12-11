@@ -1,5 +1,5 @@
 # ==============================
-# Python
+# Python and Jupyter
 # ==============================
 __pycache__/
 *.py[cod]
@@ -13,14 +13,17 @@ venv/
 env/
 
 # ==============================
-# Environment & Secrets
+# Secrets and Credentials
 # ==============================
 .env
 .env.*
 !.env.example
+credentials.json
+*.pem
+*.key
 
 # ==============================
-# Temporary Files
+# Temporary and System Files
 # ==============================
 *.tmp
 *.temp
@@ -36,17 +39,13 @@ Thumbs.db
 ~$*.xls
 
 # ==============================
-# Data Files - Review Before Committing
+# Raw Data
 # ==============================
 data/raw/*
-data/interim/*
-
-# Keep folder placeholders
 !data/raw/.gitkeep
-!data/interim/.gitkeep
 
 # ==============================
-# Local Outputs
+# Processed Data
 # ==============================
-reports/drafts/
-
+data/processed/*
+!data/processed/.gitkeep
